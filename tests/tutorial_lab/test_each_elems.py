@@ -26,4 +26,7 @@ def test_fuse_fire_and_earth(lab: Lab):
     result = lab.fuse("fire", "earth")
     assert result == "magma"
 
+def test_fuse_water_and_earth(lab: Lab):
+    result = lab.fuse("water", "earth")
+    assert result == "clay"
 # ..
